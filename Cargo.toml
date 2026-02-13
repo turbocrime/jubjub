@@ -18,7 +18,8 @@ version = "1"
 default-features = false
 
 [dependencies.bls12_381]
-version = "0.8"
+git = "https://github.com/turbocrime/bls12_381"
+branch = "tachyon"
 default-features = false
 
 [dependencies.ff]
